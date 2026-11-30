@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use digi.farm in research, please cite it."
+title: "digi.farm: a digital-twin crop simulator for every.farm"
+version: 0.1.0
+date-released: 2026-11-30
+license: MIT
+authors:
+  - family-names: Krothapalli
+    given-names: Vyom
+keywords:
+  - digital twin
+  - crop model
+  - precision agriculture
+  - every.farm
+references:
+  - type: article
+    title: "A SIMPLE crop model"
+    authors:
+      - family-names: Zhao
+        given-names: Chuang
+    journal: "European Journal of Agronomy"
+    volume: 104
+    start: 97
+    end: 106
+    year: 2019
+    doi: 10.1016/j.eja.2019.01.009

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "digifarm"
+version = "0.1.0"
+description = "digi.farm: digital-twin crop simulation for every.farm, with ML hooks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+ml = ["numpy>=1.24", "torch>=2.1", "gymnasium>=0.29"]
+dev = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["digifarm"]
+
+[tool.setuptools.package-data]
+digifarm = ["crops.json"]

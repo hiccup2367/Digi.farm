@@ -1,0 +1,25 @@
+# dependencies and build output
+node_modules/
+dist/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# secrets and private farm data: never commit these
+.env
+.env.*
+!.env.example
+*.bundle.json
+!examples/demo-farm.bundle.json
+farm-data/
+
+# editors and OS
+.DS_Store
+.vscode/
+.idea/
+*.swp

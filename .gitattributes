@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+index.html linguist-generated=true
+python/tests/fixtures.json linguist-generated=true
+python/digifarm/crops.json linguist-generated=true
+examples/demo-farm.bundle.json linguist-generated=true

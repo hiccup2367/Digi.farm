@@ -1,0 +1,33 @@
+{
+  "name": "digi-farm",
+  "version": "0.1.0",
+  "description": "Digital-twin crop simulator plug-in for every.farm",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "node build.mjs --minify",
+    "dev": "node build.mjs",
+    "demo": "node tools/make-demo.mjs",
+    "params": "node tools/export-params.mjs",
+    "fixtures": "node tools/make-fixtures.mjs",
+    "serve": "node proxy/server.mjs",
+    "check": "npm test && npm run build",
+    "export": "node tools/export-farm.mjs"
+  },
+  "author": "Vyom Krothapalli",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.24.2"
+  },
+  "type": "module",
+  "keywords": [
+    "digital-twin",
+    "agriculture",
+    "crop-model",
+    "every-farm",
+    "simulation",
+    "precision-agriculture"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

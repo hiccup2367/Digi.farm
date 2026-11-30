@@ -1,0 +1,1637 @@
+{
+ "schema": "digifarm.bundle/v1",
+ "source": "every.farm (demo, fictional)",
+ "exportedAt": "2026-11-13T00:00:00Z",
+ "farm": {
+  "id": "demo-seneca",
+  "name": "Seneca Ridge Demo Farm (fictional)",
+  "geolocation": {
+   "lat": 42.864605102407474,
+   "lng": -76.98948508564077
+  }
+ },
+ "blockHeaders": [
+  {
+   "id": "h_crop",
+   "label": "Crop",
+   "type": "Select",
+   "unit": null,
+   "timeDimension": "year"
+  },
+  {
+   "id": "h_variety",
+   "label": "Variety",
+   "type": "Text",
+   "unit": null,
+   "timeDimension": "year"
+  },
+  {
+   "id": "h_plant",
+   "label": "Plant Date",
+   "type": "Date and Time",
+   "unit": null,
+   "timeDimension": "year"
+  },
+  {
+   "id": "h_n",
+   "label": "N Rate",
+   "type": "Number",
+   "unit": "lb/ac",
+   "timeDimension": "year"
+  },
+  {
+   "id": "h_tex",
+   "label": "Soil Texture",
+   "type": "Select",
+   "unit": null,
+   "timeDimension": null
+  },
+  {
+   "id": "h_hsg",
+   "label": "Hydrologic Group",
+   "type": "Select",
+   "unit": null,
+   "timeDimension": null
+  },
+  {
+   "id": "h_irr",
+   "label": "Irrigated",
+   "type": "Select",
+   "unit": null,
+   "timeDimension": null
+  },
+  {
+   "id": "h_yield",
+   "label": "Yield",
+   "type": "Number",
+   "unit": null,
+   "timeDimension": "year"
+  }
+ ],
+ "blocks": [
+  {
+   "id": "blk_north40",
+   "name": "North 40",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.995,
+       42.8644254
+      ],
+      [
+       -76.9888723,
+       42.8642907
+      ],
+      [
+       -76.9886272,
+       42.8670305
+      ],
+      [
+       -76.9948774,
+       42.8671653
+      ],
+      [
+       -76.995,
+       42.8644254
+      ]
+     ]
+    ]
+   },
+   "values": [
+    {
+     "header": "h_crop",
+     "label": "Crop",
+     "unit": null,
+     "period": "2026",
+     "value": "Corn"
+    },
+    {
+     "header": "h_variety",
+     "label": "Variety",
+     "unit": null,
+     "period": "2026",
+     "value": "95-day hybrid"
+    },
+    {
+     "header": "h_plant",
+     "label": "Plant Date",
+     "unit": null,
+     "period": "2026",
+     "value": "2026-05-06T00:00:00Z"
+    },
+    {
+     "header": "h_n",
+     "label": "N Rate",
+     "unit": "lb/ac",
+     "period": "2026",
+     "value": 150
+    },
+    {
+     "header": "h_tex",
+     "label": "Soil Texture",
+     "unit": null,
+     "period": null,
+     "value": "Silt loam"
+    },
+    {
+     "header": "h_hsg",
+     "label": "Hydrologic Group",
+     "unit": null,
+     "period": null,
+     "value": "B"
+    },
+    {
+     "header": "h_irr",
+     "label": "Irrigated",
+     "unit": null,
+     "period": null,
+     "value": "No"
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2022",
+     "value": 168
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2023",
+     "value": 175
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2024",
+     "value": 152
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2025",
+     "value": 181
+    }
+   ],
+   "description": "",
+   "area": null,
+   "properties": {}
+  },
+  {
+   "id": "blk_lakeview",
+   "name": "Lakeview Beans",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.9883821,
+       42.8646949
+      ],
+      [
+       -76.9839702,
+       42.8646051
+      ],
+      [
+       -76.9839089,
+       42.8670305
+      ],
+      [
+       -76.9883208,
+       42.8670755
+      ],
+      [
+       -76.9883821,
+       42.8646949
+      ]
+     ]
+    ]
+   },
+   "values": [
+    {
+     "header": "h_crop",
+     "label": "Crop",
+     "unit": null,
+     "period": "2026",
+     "value": "Soybeans"
+    },
+    {
+     "header": "h_plant",
+     "label": "Plant Date",
+     "unit": null,
+     "period": "2026",
+     "value": "2026-05-21T00:00:00Z"
+    },
+    {
+     "header": "h_tex",
+     "label": "Soil Texture",
+     "unit": null,
+     "period": null,
+     "value": "Loam"
+    },
+    {
+     "header": "h_hsg",
+     "label": "Hydrologic Group",
+     "unit": null,
+     "period": null,
+     "value": "B"
+    },
+    {
+     "header": "h_irr",
+     "label": "Irrigated",
+     "unit": null,
+     "period": null,
+     "value": "No"
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2023",
+     "value": 52
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2024",
+     "value": 49
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2025",
+     "value": 55
+    }
+   ],
+   "description": "",
+   "area": null,
+   "properties": {}
+  },
+  {
+   "id": "blk_backwheat",
+   "name": "Back Wheat",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.995,
+       42.862
+      ],
+      [
+       -76.9904655,
+       42.8620898
+      ],
+      [
+       -76.990343,
+       42.864111
+      ],
+      [
+       -76.995,
+       42.8641559
+      ],
+      [
+       -76.995,
+       42.862
+      ]
+     ]
+    ]
+   },
+   "values": [
+    {
+     "header": "h_crop",
+     "label": "Crop",
+     "unit": null,
+     "period": "2026",
+     "value": "Winter wheat"
+    },
+    {
+     "header": "h_n",
+     "label": "N Rate",
+     "unit": "lb/ac",
+     "period": "2026",
+     "value": 80
+    },
+    {
+     "header": "h_tex",
+     "label": "Soil Texture",
+     "unit": null,
+     "period": null,
+     "value": "Silt loam"
+    },
+    {
+     "header": "h_hsg",
+     "label": "Hydrologic Group",
+     "unit": null,
+     "period": null,
+     "value": "C"
+    },
+    {
+     "header": "h_irr",
+     "label": "Irrigated",
+     "unit": null,
+     "period": null,
+     "value": "No"
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2023",
+     "value": 82
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2024",
+     "value": 78
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2025",
+     "value": 85
+    }
+   ],
+   "description": "",
+   "area": null,
+   "properties": {}
+  },
+  {
+   "id": "blk_spud",
+   "name": "Spud Patch",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.9900979,
+       42.862
+      ],
+      [
+       -76.9878919,
+       42.862
+      ],
+      [
+       -76.9878306,
+       42.864111
+      ],
+      [
+       -76.9900979,
+       42.8641559
+      ],
+      [
+       -76.9900979,
+       42.862
+      ]
+     ]
+    ]
+   },
+   "values": [
+    {
+     "header": "h_crop",
+     "label": "Crop",
+     "unit": null,
+     "period": "2026",
+     "value": "Potato"
+    },
+    {
+     "header": "h_variety",
+     "label": "Variety",
+     "unit": null,
+     "period": "2026",
+     "value": "Superior"
+    },
+    {
+     "header": "h_plant",
+     "label": "Plant Date",
+     "unit": null,
+     "period": "2026",
+     "value": "2026-04-30T00:00:00Z"
+    },
+    {
+     "header": "h_n",
+     "label": "N Rate",
+     "unit": "lb/ac",
+     "period": "2026",
+     "value": 160
+    },
+    {
+     "header": "h_tex",
+     "label": "Soil Texture",
+     "unit": null,
+     "period": null,
+     "value": "Sandy loam"
+    },
+    {
+     "header": "h_hsg",
+     "label": "Hydrologic Group",
+     "unit": null,
+     "period": null,
+     "value": "A"
+    },
+    {
+     "header": "h_irr",
+     "label": "Irrigated",
+     "unit": null,
+     "period": null,
+     "value": "Yes"
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2024",
+     "value": 310
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2025",
+     "value": 295
+    }
+   ],
+   "description": "",
+   "area": null,
+   "properties": {}
+  },
+  {
+   "id": "blk_tomato",
+   "name": "Market Tomatoes",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.9875855,
+       42.862
+      ],
+      [
+       -76.9865438,
+       42.862
+      ],
+      [
+       -76.9865438,
+       42.863078
+      ],
+      [
+       -76.9875855,
+       42.863078
+      ],
+      [
+       -76.9875855,
+       42.862
+      ]
+     ]
+    ]
+   },
+   "values": [
+    {
+     "header": "h_crop",
+     "label": "Crop",
+     "unit": null,
+     "period": "2026",
+     "value": "Tomato"
+    },
+    {
+     "header": "h_plant",
+     "label": "Plant Date",
+     "unit": null,
+     "period": "2026",
+     "value": "2026-05-26T00:00:00Z"
+    },
+    {
+     "header": "h_n",
+     "label": "N Rate",
+     "unit": "lb/ac",
+     "period": "2026",
+     "value": 115
+    },
+    {
+     "header": "h_tex",
+     "label": "Soil Texture",
+     "unit": null,
+     "period": null,
+     "value": "Loam"
+    },
+    {
+     "header": "h_irr",
+     "label": "Irrigated",
+     "unit": null,
+     "period": null,
+     "value": "Drip"
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2025",
+     "value": 24
+    }
+   ],
+   "description": "",
+   "area": null,
+   "properties": {}
+  },
+  {
+   "id": "blk_concord",
+   "name": "Concord Vineyard",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.9862374,
+       42.8621797
+      ],
+      [
+       -76.9839089,
+       42.8620898
+      ],
+      [
+       -76.9839089,
+       42.8644254
+      ],
+      [
+       -76.98636,
+       42.8644704
+      ],
+      [
+       -76.9862374,
+       42.8621797
+      ]
+     ]
+    ]
+   },
+   "values": [
+    {
+     "header": "h_crop",
+     "label": "Crop",
+     "unit": null,
+     "period": "2026",
+     "value": "Grapes"
+    },
+    {
+     "header": "h_variety",
+     "label": "Variety",
+     "unit": null,
+     "period": "2026",
+     "value": "Concord"
+    },
+    {
+     "header": "h_tex",
+     "label": "Soil Texture",
+     "unit": null,
+     "period": null,
+     "value": "Gravelly loam"
+    },
+    {
+     "header": "h_hsg",
+     "label": "Hydrologic Group",
+     "unit": null,
+     "period": null,
+     "value": "B"
+    },
+    {
+     "header": "h_irr",
+     "label": "Irrigated",
+     "unit": null,
+     "period": null,
+     "value": "No"
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2023",
+     "value": 7.8
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2024",
+     "value": 8.4
+    },
+    {
+     "header": "h_yield",
+     "label": "Yield",
+     "unit": null,
+     "period": "2025",
+     "value": 6.9
+    }
+   ],
+   "description": "",
+   "area": null,
+   "properties": {}
+  }
+ ],
+ "observations": [
+  {
+   "id": "dp1",
+   "collectorId": "col_scout",
+   "collectorName": "Scouting",
+   "lat": 42.863078,
+   "lng": -76.9891174,
+   "date": "2026-07-24",
+   "fields": {
+    "disease_severity_pct": 3
+   }
+  },
+  {
+   "id": "dp2",
+   "collectorId": "col_scout",
+   "collectorName": "Scouting",
+   "lat": 42.8633475,
+   "lng": -76.9851957,
+   "date": "2026-07-10",
+   "fields": {
+    "disease_severity_pct": 1
+   }
+  },
+  {
+   "id": "dp3",
+   "collectorId": "col_probe",
+   "collectorName": "Soil probe",
+   "lat": 42.8655932,
+   "lng": -76.9919362,
+   "date": "2026-07-01",
+   "fields": {
+    "soil_moisture_pct": 48
+   }
+  }
+ ],
+ "ndvi": [
+  {
+   "lng": -76.9947549,
+   "lat": 42.8621347,
+   "value": 0.768,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9947549,
+   "lat": 42.8626288,
+   "value": 0.769,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9947549,
+   "lat": 42.8631229,
+   "value": 0.805,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9947549,
+   "lat": 42.863617,
+   "value": 0.792,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9947549,
+   "lat": 42.864111,
+   "value": 0.782,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9947549,
+   "lat": 42.8646051,
+   "value": 0.773,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9947549,
+   "lat": 42.8650992,
+   "value": 0.77,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9947549,
+   "lat": 42.8655932,
+   "value": 0.758,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9947549,
+   "lat": 42.8660873,
+   "value": 0.771,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9947549,
+   "lat": 42.8665814,
+   "value": 0.782,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9940808,
+   "lat": 42.8621347,
+   "value": 0.796,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9940808,
+   "lat": 42.8626288,
+   "value": 0.791,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9940808,
+   "lat": 42.8631229,
+   "value": 0.814,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9940808,
+   "lat": 42.863617,
+   "value": 0.801,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9940808,
+   "lat": 42.864111,
+   "value": 0.781,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9940808,
+   "lat": 42.8646051,
+   "value": 0.777,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9940808,
+   "lat": 42.8650992,
+   "value": 0.763,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9940808,
+   "lat": 42.8655932,
+   "value": 0.766,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9940808,
+   "lat": 42.8660873,
+   "value": 0.758,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9940808,
+   "lat": 42.8665814,
+   "value": 0.793,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9934068,
+   "lat": 42.8621347,
+   "value": 0.81,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9934068,
+   "lat": 42.8626288,
+   "value": 0.834,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9934068,
+   "lat": 42.8631229,
+   "value": 0.804,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9934068,
+   "lat": 42.863617,
+   "value": 0.796,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9934068,
+   "lat": 42.864111,
+   "value": 0.784,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9934068,
+   "lat": 42.8646051,
+   "value": 0.771,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9934068,
+   "lat": 42.8650992,
+   "value": 0.762,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9934068,
+   "lat": 42.8655932,
+   "value": 0.759,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9934068,
+   "lat": 42.8660873,
+   "value": 0.733,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9934068,
+   "lat": 42.8665814,
+   "value": 0.782,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9927328,
+   "lat": 42.8621347,
+   "value": 0.83,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9927328,
+   "lat": 42.8626288,
+   "value": 0.832,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9927328,
+   "lat": 42.8631229,
+   "value": 0.831,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9927328,
+   "lat": 42.863617,
+   "value": 0.833,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9927328,
+   "lat": 42.864111,
+   "value": 0.802,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9927328,
+   "lat": 42.8646051,
+   "value": 0.788,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9927328,
+   "lat": 42.8650992,
+   "value": 0.756,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9927328,
+   "lat": 42.8655932,
+   "value": 0.708,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9927328,
+   "lat": 42.8660873,
+   "value": 0.716,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9927328,
+   "lat": 42.8665814,
+   "value": 0.745,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9920587,
+   "lat": 42.8621347,
+   "value": 0.826,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9920587,
+   "lat": 42.8626288,
+   "value": 0.809,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9920587,
+   "lat": 42.8631229,
+   "value": 0.807,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9920587,
+   "lat": 42.863617,
+   "value": 0.824,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9920587,
+   "lat": 42.864111,
+   "value": 0.788,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9920587,
+   "lat": 42.8646051,
+   "value": 0.76,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9920587,
+   "lat": 42.8650992,
+   "value": 0.73,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9920587,
+   "lat": 42.8655932,
+   "value": 0.729,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9920587,
+   "lat": 42.8660873,
+   "value": 0.723,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9920587,
+   "lat": 42.8665814,
+   "value": 0.747,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9913847,
+   "lat": 42.8621347,
+   "value": 0.816,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9913847,
+   "lat": 42.8626288,
+   "value": 0.816,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9913847,
+   "lat": 42.8631229,
+   "value": 0.803,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9913847,
+   "lat": 42.863617,
+   "value": 0.793,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9913847,
+   "lat": 42.864111,
+   "value": 0.805,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9913847,
+   "lat": 42.8646051,
+   "value": 0.754,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9913847,
+   "lat": 42.8650992,
+   "value": 0.719,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9913847,
+   "lat": 42.8655932,
+   "value": 0.718,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9913847,
+   "lat": 42.8660873,
+   "value": 0.709,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9913847,
+   "lat": 42.8665814,
+   "value": 0.72,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9907106,
+   "lat": 42.8621347,
+   "value": 0.817,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9907106,
+   "lat": 42.8626288,
+   "value": 0.826,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9907106,
+   "lat": 42.8631229,
+   "value": 0.808,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9907106,
+   "lat": 42.863617,
+   "value": 0.812,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9907106,
+   "lat": 42.864111,
+   "value": 0.79,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9907106,
+   "lat": 42.8646051,
+   "value": 0.78,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9907106,
+   "lat": 42.8650992,
+   "value": 0.725,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9907106,
+   "lat": 42.8655932,
+   "value": 0.727,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9907106,
+   "lat": 42.8660873,
+   "value": 0.735,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9907106,
+   "lat": 42.8665814,
+   "value": 0.762,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9900366,
+   "lat": 42.8621347,
+   "value": 0.811,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9900366,
+   "lat": 42.8626288,
+   "value": 0.805,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9900366,
+   "lat": 42.8631229,
+   "value": 0.794,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9900366,
+   "lat": 42.863617,
+   "value": 0.804,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9900366,
+   "lat": 42.864111,
+   "value": 0.795,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9900366,
+   "lat": 42.8646051,
+   "value": 0.765,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9900366,
+   "lat": 42.8650992,
+   "value": 0.762,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9900366,
+   "lat": 42.8655932,
+   "value": 0.721,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9900366,
+   "lat": 42.8660873,
+   "value": 0.743,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9900366,
+   "lat": 42.8665814,
+   "value": 0.746,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9893625,
+   "lat": 42.8621347,
+   "value": 0.782,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9893625,
+   "lat": 42.8626288,
+   "value": 0.774,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9893625,
+   "lat": 42.8631229,
+   "value": 0.782,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9893625,
+   "lat": 42.863617,
+   "value": 0.788,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9893625,
+   "lat": 42.864111,
+   "value": 0.767,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9893625,
+   "lat": 42.8646051,
+   "value": 0.771,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9893625,
+   "lat": 42.8650992,
+   "value": 0.749,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9893625,
+   "lat": 42.8655932,
+   "value": 0.753,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9893625,
+   "lat": 42.8660873,
+   "value": 0.757,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9893625,
+   "lat": 42.8665814,
+   "value": 0.755,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9886885,
+   "lat": 42.8621347,
+   "value": 0.747,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9886885,
+   "lat": 42.8626288,
+   "value": 0.744,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9886885,
+   "lat": 42.8631229,
+   "value": 0.734,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9886885,
+   "lat": 42.863617,
+   "value": 0.734,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9886885,
+   "lat": 42.864111,
+   "value": 0.769,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9886885,
+   "lat": 42.8646051,
+   "value": 0.762,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9886885,
+   "lat": 42.8650992,
+   "value": 0.751,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9886885,
+   "lat": 42.8655932,
+   "value": 0.725,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9886885,
+   "lat": 42.8660873,
+   "value": 0.749,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9886885,
+   "lat": 42.8665814,
+   "value": 0.75,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9880144,
+   "lat": 42.8621347,
+   "value": 0.749,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9880144,
+   "lat": 42.8626288,
+   "value": 0.76,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9880144,
+   "lat": 42.8631229,
+   "value": 0.731,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9880144,
+   "lat": 42.863617,
+   "value": 0.759,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9880144,
+   "lat": 42.864111,
+   "value": 0.745,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9880144,
+   "lat": 42.8646051,
+   "value": 0.75,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9880144,
+   "lat": 42.8650992,
+   "value": 0.742,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9880144,
+   "lat": 42.8655932,
+   "value": 0.75,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9880144,
+   "lat": 42.8660873,
+   "value": 0.722,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9880144,
+   "lat": 42.8665814,
+   "value": 0.757,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9873404,
+   "lat": 42.8621347,
+   "value": 0.732,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9873404,
+   "lat": 42.8626288,
+   "value": 0.734,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9873404,
+   "lat": 42.8631229,
+   "value": 0.718,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9873404,
+   "lat": 42.863617,
+   "value": 0.727,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9873404,
+   "lat": 42.864111,
+   "value": 0.72,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9873404,
+   "lat": 42.8646051,
+   "value": 0.744,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9873404,
+   "lat": 42.8650992,
+   "value": 0.745,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9873404,
+   "lat": 42.8655932,
+   "value": 0.74,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9873404,
+   "lat": 42.8660873,
+   "value": 0.737,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9873404,
+   "lat": 42.8665814,
+   "value": 0.75,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9866664,
+   "lat": 42.8621347,
+   "value": 0.735,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9866664,
+   "lat": 42.8626288,
+   "value": 0.74,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9866664,
+   "lat": 42.8631229,
+   "value": 0.749,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9866664,
+   "lat": 42.863617,
+   "value": 0.73,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9866664,
+   "lat": 42.864111,
+   "value": 0.72,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9866664,
+   "lat": 42.8646051,
+   "value": 0.734,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9866664,
+   "lat": 42.8650992,
+   "value": 0.742,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9866664,
+   "lat": 42.8655932,
+   "value": 0.744,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9866664,
+   "lat": 42.8660873,
+   "value": 0.718,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9866664,
+   "lat": 42.8665814,
+   "value": 0.733,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9859923,
+   "lat": 42.8621347,
+   "value": 0.736,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9859923,
+   "lat": 42.8626288,
+   "value": 0.738,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9859923,
+   "lat": 42.8631229,
+   "value": 0.724,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9859923,
+   "lat": 42.863617,
+   "value": 0.727,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9859923,
+   "lat": 42.864111,
+   "value": 0.735,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9859923,
+   "lat": 42.8646051,
+   "value": 0.736,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9859923,
+   "lat": 42.8650992,
+   "value": 0.724,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9859923,
+   "lat": 42.8655932,
+   "value": 0.717,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9859923,
+   "lat": 42.8660873,
+   "value": 0.724,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9859923,
+   "lat": 42.8665814,
+   "value": 0.718,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9853183,
+   "lat": 42.8621347,
+   "value": 0.734,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9853183,
+   "lat": 42.8626288,
+   "value": 0.765,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9853183,
+   "lat": 42.8631229,
+   "value": 0.769,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9853183,
+   "lat": 42.863617,
+   "value": 0.733,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9853183,
+   "lat": 42.864111,
+   "value": 0.737,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9853183,
+   "lat": 42.8646051,
+   "value": 0.746,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9853183,
+   "lat": 42.8650992,
+   "value": 0.75,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9853183,
+   "lat": 42.8655932,
+   "value": 0.759,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9853183,
+   "lat": 42.8660873,
+   "value": 0.745,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9853183,
+   "lat": 42.8665814,
+   "value": 0.745,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9846442,
+   "lat": 42.8621347,
+   "value": 0.779,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9846442,
+   "lat": 42.8626288,
+   "value": 0.776,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9846442,
+   "lat": 42.8631229,
+   "value": 0.78,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9846442,
+   "lat": 42.863617,
+   "value": 0.769,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9846442,
+   "lat": 42.864111,
+   "value": 0.78,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9846442,
+   "lat": 42.8646051,
+   "value": 0.764,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9846442,
+   "lat": 42.8650992,
+   "value": 0.77,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9846442,
+   "lat": 42.8655932,
+   "value": 0.759,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9846442,
+   "lat": 42.8660873,
+   "value": 0.769,
+   "date": "2026-07-15"
+  },
+  {
+   "lng": -76.9846442,
+   "lat": 42.8665814,
+   "value": 0.779,
+   "date": "2026-07-15"
+  }
+ ],
+ "weather": null
+}

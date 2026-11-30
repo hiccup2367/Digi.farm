@@ -1,0 +1,74 @@
+{
+  "headerMap": {
+    "crop": [
+      "crop",
+      "crop type",
+      "commodity",
+      "cultivar",
+      "variety",
+      "planted crop",
+      "what is planted"
+    ],
+    "plantingDate": [
+      "planting date",
+      "plant date",
+      "sowing date",
+      "seeding date",
+      "date planted"
+    ],
+    "nRate": [
+      "n rate",
+      "nitrogen rate",
+      "nitrogen",
+      "n applied",
+      "total n"
+    ],
+    "awc": [
+      "awc",
+      "available water capacity",
+      "available water",
+      "water holding capacity"
+    ],
+    "soilTexture": [
+      "soil texture",
+      "texture",
+      "soil type",
+      "soil"
+    ],
+    "hydGroup": [
+      "hydrologic group",
+      "hydrologic soil group",
+      "hsg"
+    ],
+    "irrigated": [
+      "irrigated",
+      "irrigation",
+      "has irrigation"
+    ],
+    "yield": [
+      "yield",
+      "historical yield",
+      "yield history",
+      "harvest yield"
+    ],
+    "rootDepth": [
+      "root depth",
+      "rooting depth",
+      "soil depth",
+      "root zone depth"
+    ],
+    "sprays": [
+      "fungicide sprays",
+      "spray count",
+      "sprays"
+    ],
+    "tsum": [
+      "tsum",
+      "gdd to maturity",
+      "relative maturity gdd"
+    ]
+  },
+  "defaultCrop": "corn",
+  "gridCols": 34,
+  "gridRows": 20
+}

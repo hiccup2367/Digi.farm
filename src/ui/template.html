@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>digi.farm: a digital twin for every.farm</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Silkscreen&family=VT323&display=swap" rel="stylesheet">
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <canvas id="logo" width="16" height="16"></canvas>
+      <div>
+        <div class="title">digi.farm</div>
+        <div class="sub">a digital twin plug-in for every.farm</div>
+      </div>
+    </div>
+    <div class="farm-badge" id="farmBadge"></div>
+  </header>
+
+  <div class="layout">
+    <section class="stage">
+      <div class="hud parchment">
+        <div class="hud-cell"><div class="hud-k">Date</div><div class="hud-v" id="hudDate">&nbsp;</div></div>
+        <div class="hud-cell"><div class="hud-k">Weather</div><div class="hud-v" id="hudWeather">&nbsp;</div></div>
+        <div class="hud-cell"><div class="hud-k">Scenario</div><div class="hud-v" id="hudScenario">&nbsp;</div></div>
+        <div class="hud-cell"><div class="hud-k">Farm profit (median)</div><div class="hud-v" id="hudProfit">&nbsp;</div></div>
+      </div>
+      <div class="world-wrap" id="worldWrap">
+        <canvas id="world"></canvas>
+        <div id="tileTip" class="tile-tip parchment" hidden></div>
+        <div id="busy" class="busy" hidden><span>Growing a few thousand seasons</span><span class="dots"></span></div>
+      </div>
+      <div class="timeline parchment">
+        <button id="play" class="btn icon" title="Play / pause (space)">&#9654;</button>
+        <input type="range" id="dayRange" min="0" max="10" value="0" aria-label="Day of season">
+        <select id="speed" aria-label="Playback speed">
+          <option value="3">3 days/s</option>
+          <option value="8" selected>8 days/s</option>
+          <option value="20">20 days/s</option>
+        </select>
+        <label class="member-pick">Weather draw <select id="member"></select></label>
+      </div>
+      <div class="legend parchment">
+        <span><i class="sw" style="background:#b08858"></i>dry soil</span>
+        <span><i class="sw" style="background:#5e3c22"></i>wet soil</span>
+        <span><i class="sw" style="background:#4fa83d"></i>healthy</span>
+        <span><i class="sw" style="background:#c9b544"></i>stressed</span>
+        <span><i class="sw" style="background:#8b6a3a"></i>dying</span>
+        <span><i class="sw" style="background:#6b3f1e"></i>disease</span>
+        <span><i class="sw" style="background:#6aa8ec"></i>pooling</span>
+        <span class="muted">Click a block. The map shows one weather draw; numbers summarise all of them.</span>
+      </div>
+    </section>
+
+    <aside class="panel parchment">
+      <nav class="tabs" role="tablist">
+        <button data-tab="farm" class="tab active">Farm</button>
+        <button data-tab="whatif" class="tab">What if</button>
+        <button data-tab="budget" class="tab">Budget</button>
+        <button data-tab="block" class="tab">Block</button>
+        <button data-tab="data" class="tab">Data &amp; ML</button>
+        <button data-tab="model" class="tab">Model</button>
+      </nav>
+      <div class="tab-body" id="tab-farm"></div>
+      <div class="tab-body" id="tab-whatif" hidden></div>
+      <div class="tab-body" id="tab-budget" hidden></div>
+      <div class="tab-body" id="tab-block" hidden></div>
+      <div class="tab-body" id="tab-data" hidden></div>
+      <div class="tab-body" id="tab-model" hidden></div>
+    </aside>
+  </div>
+  <footer class="foot" id="foot"></footer>
+</div>
+<script>/*__JS__*/</script>
+</body>
+</html>
