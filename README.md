@@ -1,5 +1,7 @@
 # digi.farm
 
+[![CI](https://github.com/hiccup2367/Digi.farm/actions/workflows/ci.yml/badge.svg)](https://github.com/hiccup2367/Digi.farm/actions/workflows/ci.yml)
+
 A digital twin for farms on [every.farm](https://every.farm/), the Cornell AgriTech and NASA Acres precision-agriculture platform.
 
 digi.farm reads a farm's blocks, block data, satellite NDVI and field observations from the every.farm Developer API, builds a crop-and-soil model of every block, and runs the season forward through dozens of possible weather years. You can then ask it questions: what does a summer drought do to the North 40, how bad is a late-blight year on the potatoes, and where should an extra $100 go to get the most back. Results are drawn as a pixel-art farm (each tile is painted from the simulated state of that patch of ground) and can be written back into every.farm as a dataset and as block values.
@@ -60,17 +62,14 @@ python -m digifarm.hybrid       # learns a missing heat effect inside the growth
 
 ## Put it online with GitHub Pages
 
-The repo ships a workflow that builds the app and publishes it on every push to `main`.
+The repo ships a workflow that builds the app and publishes it on every push to `main`. To turn it on, open the repository's Settings, then Pages, and set Source to "GitHub Actions".
 
-1. Create an empty repository on GitHub (no README, no license, since this repo has both).
-2. Push this one:
-   ```bash
-   git remote add origin https://github.com/<your-username>/digi-farm.git
-   git push -u origin main
-   ```
-3. In the repository, open Settings, then Pages, and set Source to "GitHub Actions".
+```bash
+git clone https://github.com/hiccup2367/Digi.farm.git
+cd Digi.farm
+```
 
-The app then lives at `https://<your-username>.github.io/digi-farm/`. Pages is a static host, so the live every.farm connection there depends on the browser being allowed to call `api.every.farm`. The snapshot route (export, then drop the file) always works.
+The app then lives at https://hiccup2367.github.io/Digi.farm/. Pages is a static host, so the live every.farm connection there depends on the browser being allowed to call `api.every.farm`. The snapshot route (export, then drop the file) always works.
 
 ## How it plugs into every.farm
 
